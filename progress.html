@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="sv">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Framsteg</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            margin: 0;
+            padding: 20px;
+            background-color: #f9f9f9;
+        }
+        h1 {
+            text-align: center;
+            color: #2c3e50;
+        }
+        .progress-container {
+            margin: 20px 0;
+        }
+        .progress-bar {
+            width: 100%;
+            background-color: #ddd;
+            border-radius: 10px;
+            overflow: hidden;
+            margin-bottom: 10px;
+        }
+        .progress-bar span {
+            display: block;
+            height: 20px;
+            background-color: #4caf50;
+            width: 0%; /* Adjust this width dynamically */
+        }
+        .progress-item {
+            display: flex;
+            align-items: center;
+            margin-bottom: 10px;
+        }
+        .progress-item span {
+            margin-right: 10px;
+            width: 150px;
+        }
+        .progress-item .progress-bar {
+            flex: 1;
+        }
+    </style>
+</head>
+<body>
+    <h1>Framsteg</h1>
+
+    <div class="progress-container">
+        <h2>Övergripande Framsteg</h2>
+        <div class="progress-bar">
+            <span style="width: 75%;"></span> <!-- Adjust width dynamically -->
+        </div>
+    </div>
+
+    <div class="progress-container">
+        <h2>Individuella Framsteg</h2>
+        <div class="progress-item">
+            <span>Projekt A</span>
+            <div class="progress-bar">
+                <span style="width: 50%;"></span> <!-- Adjust width dynamically -->
+            </div>
+        </div>
+        <div class="progress-item">
+            <span>Projekt B</span>
+            <div class="progress-bar">
+                <span style="width: 30%;"></span> <!-- Adjust width dynamically -->
+            </div>
+        </div>
+        <div class="progress-item">
+            <span>Projekt C</span>
+            <div class="progress-bar">
+                <span style="width: 90%;"></span> <!-- Adjust width dynamically -->
+            </div>
+        </div>
+        <div class="progress-item">
+            <span>Projekt D</span>
+            <div class="progress-bar">
+                <span style="width: 65%;"></span> <!-- Adjust width dynamically -->
+            </div>
+        </div>
+    </div>
+</body>
+</html>
